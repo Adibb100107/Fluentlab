@@ -128,10 +128,16 @@
             <div id="reg-avatars" class="avatar-picker"></div>
           </div>
 
-          <label class="ref-field">
-            <span class="ref-lbl">Kode teman <em class="ref-badge">+50 Koin</em></span>
-            <input type="text" id="reg-ref" placeholder="Opsional (FL-SERU)" />
-          </label>
+          <details class="ref-details">
+            <summary class="ref-summary">
+              <span>Punya kode teman? <em class="ref-badge">+50 Koin</em></span>
+              <span class="ref-caret" aria-hidden="true"></span>
+            </summary>
+            <label class="ref-field">
+              <span class="ref-lbl">Kode undangan</span>
+              <input type="text" id="reg-ref" placeholder="Contoh: FL-SERU" />
+            </label>
+          </details>
 
           <label id="migrate-wrap" class="check-line hidden">
             <input type="checkbox" id="reg-migrate" checked />
@@ -165,7 +171,7 @@
 
         <div class="auth-divider"><span>atau</span></div>
         <button id="btn-guest" class="btn-outline full" type="button"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Coba Cepat (Mode Tamu)</button>
-        <p class="auth-note">Tersimpan lokal &amp; password di-hash di browser &middot; dukung multi-akun &amp; backup JSON.</p>
+        <p class="auth-note">Data tersimpan lokal &amp; di-hash &middot; dukung multi-akun &amp; backup JSON.</p>
       </div>
     </div>
   </div>
@@ -949,5 +955,6 @@
   <script src="extra-data.js"></script>
   <script src="app.js"></script>
   <script src="features.js"></script>
+  <script src="avatar-3d.js"></script>
 </body>
 </html>
